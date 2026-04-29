@@ -1,0 +1,359 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{99B28BA3-1CD2-4150-8808-2718B48343BA}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Blood_Bank</RootNamespace>
+    <AssemblyName>Blood Bank</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddNewDonor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddNewDonor.Designer.cs">
+      <DependentUpon>AddNewDonor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AllDonorDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AllDonorDetails.Designer.cs">
+      <DependentUpon>AllDonorDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard.Designer.cs">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteDonor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DeleteDonor.Designer.cs">
+      <DependentUpon>DeleteDonor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="function.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SearchBloodDonorAddress.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SearchBloodDonorAddress.Designer.cs">
+      <DependentUpon>SearchBloodDonorAddress.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SearchBlooodDonorBllodGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SearchBlooodDonorBllodGroup.Designer.cs">
+      <DependentUpon>SearchBlooodDonorBllodGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StockDecrease.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StockDecrease.Designer.cs">
+      <DependentUpon>StockDecrease.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StockDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StockDetails.Designer.cs">
+      <DependentUpon>StockDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StockIncrease.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StockIncrease.Designer.cs">
+      <DependentUpon>StockIncrease.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateDonorDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateDonorDetails.Designer.cs">
+      <DependentUpon>UpdateDonorDetails.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AddNewDonor.resx">
+      <DependentUpon>AddNewDonor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AllDonorDetails.resx">
+      <DependentUpon>AllDonorDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dashboard.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DeleteDonor.resx">
+      <DependentUpon>DeleteDonor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="SearchBloodDonorAddress.resx">
+      <DependentUpon>SearchBloodDonorAddress.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SearchBlooodDonorBllodGroup.resx">
+      <DependentUpon>SearchBlooodDonorBllodGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StockDecrease.resx">
+      <DependentUpon>StockDecrease.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StockDetails.resx">
+      <DependentUpon>StockDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StockIncrease.resx">
+      <DependentUpon>StockIncrease.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UpdateDonorDetails.resx">
+      <DependentUpon>UpdateDonorDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="UpdateDonorDetails.Designer.form" />
+    <None Include="UpdateDonorDetails.form">
+      <SubType>Form</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1000_F_235280243_vJnkWWWA8a7g45Xk41J6uu1op7mJBU0w.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1000_F_133740397_5SK2MN3Zc76FXVcpJyUNQuta4Ar2rQqm.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1000_F_454099801_32LqElT2W1vgRQ6YRsp3h2IsKQxTCnaG.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIP.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIP2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\R.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\R22.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="NewFolder1\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\person-icon-blue-15.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\person-icon-blue-152.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search donor23.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search donor234.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search donor2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stock.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\update3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\630.9-edit-icon-iconbunny2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\location23.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blood-types_o-positive_blood-drop13.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blood-types_o-positive_blood-drop14.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blood-types_o-positive_blood-drop15.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\downloadincrease12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\downloadincrease123.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\decrease12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\details1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete34.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blood-donation-image.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blood-donation-image1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login-blue-3d-realistic-square-isolated-button-vector-9114382.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\l2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pwd23.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\b3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\b4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\i2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\d2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\b31.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\b32.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back112.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\a-pattern-for-blood-donation-on-a-white-background-medical-blood-collection-bag-patch-needle-hands-warm-up-ball-heart-elements-of-medical-parts-printing-on-textiles-and-paper-medical-vector.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\set-of-vector-illustration-for-world-blood-donor-day-with-cute-cartoon-blood-drops-character-with-blood-bag-2D771RJ.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blood-donation-charity-cartoons-vector.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blood-donation-charity-cartoons-vector1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\give-blood.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\give-blood1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\give-blood2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\last.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\donating-blood1.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
